@@ -3,11 +3,10 @@ with open("./input.txt", "r") as f:
     lines = [i.strip() for i in f.readlines()]
 
 trail = list("roygbv")
-previous = "r"
 current = 0
 
 for i in lines[0]:
-    if i == previous:
+    if i == trail[0]:
         current += 6
         continue
 
